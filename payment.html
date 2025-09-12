@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Payment (Demo)</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="scripts.js"></script>
+</head>
+<body>
+  <header class="service-header">
+    <h1>Secure Payment (Demo)</h1>
+    <p id="payAmount">Amount: ₹0</p>
+  </header>
+
+  <main class="payment-box">
+    <form id="paymentForm" class="form" novalidate>
+      <h3>Choose a payment method</h3>
+
+      <label>Pay via UPI</label>
+      <input type="text" placeholder="yourname@upi" />
+
+      <div style="text-align:center;margin:10px 0;color:var(--muted)">— OR —</div>
+
+      <label>Pay via Card</label>
+      <input type="text" inputmode="numeric" placeholder="Card Number" />
+      <div class="grid-2">
+        <input type="text" inputmode="numeric" placeholder="MM/YY" />
+        <input type="text" inputmode="numeric" placeholder="CVV" />
+      </div>
+
+      <button type="submit" class="pay-btn">Pay Now (Demo)</button>
+      <a class="btn-secondary" href="index.html#services" style="margin-left:8px">← Cancel</a>
+    </form>
+
+    <div id="paySuccess" class="success-wrap" style="display:none">
+      <h2>✅ Payment Successful</h2>
+      <p>Thanks for enrolling! A confirmation email will be sent shortly.</p>
+      <a class="btn" href="index.html">Back to Home</a>
+    </div>
+  </main>
+</body>
+</html>
